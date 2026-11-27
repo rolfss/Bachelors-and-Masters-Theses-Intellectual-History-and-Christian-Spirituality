@@ -2,5 +2,5 @@
 
 Both theses are in Norwegian.
 
-- **Bachelor’s thesis (2016)** · [Jesu kjærlighet som radikal morskjærlighet (PDF)](./Bachelors-Thesis.pdf)
-- **Master’s thesis (2018)** · [Mystisk erfaring og reform i den spanske gullalder (PDF)](./Masters-Thesis.pdf)
+- **Bachelor’s thesis (2016)** · [Jesu kjærlighet som radikal morskjærlighet (download PDF)](https://raw.githubusercontent.com/rolfss/Bachelors-and-Masters-Theses/main/Bachelors-Thesis.pdf)
+- **Master’s thesis (2018)** · [Mystisk erfaring og reform i den spanske gullalder (download PDF)](https://raw.githubusercontent.com/rolfss/Bachelors-and-Masters-Theses/main/Masters-Thesis.pdf)
